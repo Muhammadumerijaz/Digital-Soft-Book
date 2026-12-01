@@ -1,32 +1,19 @@
 # 📘 Digital Soft Book
 
 
-<img width="250" height="500" alt="0" src="https://github.com/user-attachments/assets/40d39876-5ed1-4a27-8c64-a5f5e3e99440" />
-<img width="250" height="500" alt="1" src="https://github.com/user-attachments/assets/cc2bc048-9e78-4e99-9ee1-cf4c853974fc" />
-<img width="250" height="500" alt="5" src="https://github.com/user-attachments/assets/6fed027e-0375-41cb-a049-65dcb5152910" />
-<img width="250" height="500" alt="4" src="https://github.com/user-attachments/assets/e5737136-e948-4e9e-a0f6-46c70eca83e6" />
-<img width="250" height="500" alt="3" src="https://github.com/user-attachments/assets/b313ec4b-67eb-4fa1-b5e4-05f79e0b3ab3" />
-<img width="250" height="500" alt="6" src="https://github.com/user-attachments/assets/3d3e3ef9-22fc-47a0-90ca-a0b5882c0909" />
-
-
-
-
 
 ### A simple, profile-based digital khata for tracking money given and received.
 
-**Keep every account organised. Understand balances at a glance.**
+**An integrated Hospital Management & Electronic Medical Information System for Android.**
 
-[![Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
-[![Kotlin](https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![Jetpack
-Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
-[![License](https://img.shields.io/badge/License-See%20repository-lightgrey)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
+[![Category](https://img.shields.io/badge/Category-Healthcare%20%26%20Hospital%20Management-167D9A)](https://softvibetech.itch.io/med-record-emis-system)
+[![Release](https://img.shields.io/badge/Release-Available-success)](https://softvibetech.itch.io/med-record-emis-system)
 
-[Get the Download APP](https://github.com/Muhammadumerijaz/Digital-Soft-Book/blob/main/Digital%20Soft%20Book_1.0%20(1)%20(1).apk) :::
-[Source code](https://github.com/Muhammadumerijaz/Digital-Soft-Book) :::
-[Project page](https://softvibetech.itch.io/digital-soft-book) :::
-[Get the APK](https://github.com/Muhammadumerijaz/Digital-Soft-Book) :::
-:::
+[⬇️ Download Android App](https://softvibetech.itch.io/med-record-emis-system) · [🌐 Project Page](https://softvibetech.itch.io/med-record-emis-system) · [👨‍💻 Developer GitHub](https://github.com/Muhammadumerijaz)
+
+</div>
+
 
 ------------------------------------------------------------------------
 
@@ -41,6 +28,13 @@ their records.
 The repository identifies the project as **Digital Soft Book 1.0**. The
 interface code in the repository includes profile management, account
 creation, language selection, and light/dark theme-aware layouts.
+
+<img width="250" height="500" alt="0" src="https://github.com/user-attachments/assets/40d39876-5ed1-4a27-8c64-a5f5e3e99440" />
+<img width="250" height="500" alt="1" src="https://github.com/user-attachments/assets/cc2bc048-9e78-4e99-9ee1-cf4c853974fc" />
+<img width="250" height="500" alt="5" src="https://github.com/user-attachments/assets/6fed027e-0375-41cb-a049-65dcb5152910" />
+<img width="250" height="500" alt="4" src="https://github.com/user-attachments/assets/e5737136-e948-4e9e-a0f6-46c70eca83e6" />
+<img width="250" height="500" alt="3" src="https://github.com/user-attachments/assets/b313ec4b-67eb-4fa1-b5e4-05f79e0b3ab3" />
+<img width="250" height="500" alt="6" src="https://github.com/user-attachments/assets/3d3e3ef9-22fc-47a0-90ca-a0b5882c0909" />
 
 ## 🌟 Features
 
@@ -68,6 +62,25 @@ creation, language selection, and light/dark theme-aware layouts.
 > and AI features should be confirmed against the complete app source
 > and a running build before being documented as guaranteed
 > capabilities.
+
+> The modules and feature names above reflect the public itch.io project description. A listed module or dashboard indicator should not be interpreted as a guarantee of a particular backend, clinical workflow, uptime, or regulatory certification.
+
+## 📱 Download the Android App
+
+**Android APK — approximately 27 MB**
+
+[![Download on itch.io](https://img.shields.io/badge/Download%20APK-itch.io-fa5c5c?logo=itchdotio&logoColor=white)](https://softvibetech.itch.io/digital-soft-book)
+
+**[Download Digital Soft Book](https://softvibetech.itch.io/digital-soft-book)**
+
+### Installation
+1. Open the [official itch.io project page](https://softvibetech.itch.io/digital-soft-book).
+2. Download `Digital Soft Book.apk`.
+3. Open the downloaded APK on your Android device.
+4. If Android displays an installation warning, proceed only if you trust the source and intend to install this app.
+5. Follow Android's prompts to complete installation.
+6. Open the app.
+
 
 ## 📱 Download
 
@@ -199,29 +212,41 @@ Contributions, bug reports, and suggestions are welcome.
 
 Please avoid including personal financial data, API keys, or credentials
 in issues and pull requests.
+## 👨‍💻 Ownership & Credits
 
-## 👨‍💻 Credits
+**Project Owner / Developer: Engr Muhammad Umer Ijaz**
 
-**Created by Muhammad Umer Ijaz**\
-Project / brand: **Soft Vibe Tech**
+**Brand: Soft Vibe Tech**
 
--   GitHub: [@Muhammadumerijaz](https://github.com/Muhammadumerijaz)
--   LinkedIn: [Muhammad Umer
-    Ijaz](https://www.linkedin.com/in/muhammadumerijaz/)
--   Soft Vibe Tech: [itch.io project
-    page](https://softvibetech.itch.io/digital-soft-book)
+- **GitHub:** [github.com/Muhammadumerijaz](https://github.com/Muhammadumerijaz)
+- **LinkedIn:** [Muhammad Umer Ijaz](https://www.linkedin.com/in/muhammadumerijaz/)
+- **Project Publisher:** [Soft Vibe Tech on itch.io](https://softvibetech.itch.io/med-record-emis-system)
+- **Project Page:** [Med Record EMIS System](https://softvibetech.itch.io/med-record-emis-system)
 
-## 📄 License
+All project ownership and developer credits in this documentation are attributed to ** Engr Muhammad Umer Ijaz / Soft Vibe Tech**, as specified by the project owner.
 
-No license file was visible in the repository when this README was
-prepared. Until a `LICENSE` file is added, reuse, redistribution, and
-modification permissions are not explicitly granted. Add the license
-that matches the author's intent.
+Third-party product names and trademarks belong to their respective owners.
 
-------------------------------------------------------------------------
+## 🤝 Feedback & Support
 
+For project information, feedback, or business enquiries, please use the project publisher page or contact the developer through the professional profiles linked above.
 
-**Digital Soft Book ---**
+## 📄 License & Usage
 
-Copyright **Soft Vibe Tech**.
+No explicit open-source license was identified in the supplied project listing. Unless the owner publishes a license, this README does not grant permission to copy, modify, redistribute, or commercially reuse the application or its assets.
+
+Please contact the project owner for licensing and distribution permissions.
+
+---
+
+<div align="center">
+
+### Built with a vision for connected healthcare.
+
+**Med Record EMIS System**  
+**A Soft Vibe Tech Project**
+
+[Download App](https://softvibetech.itch.io/med-record-emis-system) · [GitHub](https://github.com/Muhammadumerijaz) · [LinkedIn](https://www.linkedin.com/in/muhammadumerijaz/)
+
+</div>
 :::
